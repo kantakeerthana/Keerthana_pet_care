@@ -1,0 +1,2315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pet Passport | Keerthana Pet Care & Veterinary Clinic</title>
+
+    <!-- Main Website CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVIGATION BAR
+===================================================== -->
+
+<header class="navbar">
+
+    <div class="logo">
+
+        <span class="logo-icon">🐾</span>
+
+        <div class="logo-text">
+
+            <strong>Keerthana</strong>
+
+            <small>
+                Pet Care & Veterinary Clinic
+            </small>
+
+        </div>
+
+    </div>
+
+
+    <nav>
+
+        <a href="index.html">
+            Home
+        </a>
+
+        <a href="about.html">
+            About Us
+        </a>
+
+        <a href="services.html">
+            Services
+        </a>
+
+        <a href="vaccination.html">
+            Vaccination
+        </a>
+
+        <a href="cleaning.html">
+            Cleaning
+        </a>
+
+        <a href="petpassport.html" class="active">
+            Pet Passport
+        </a>
+
+        <a href="contact.html">
+            Contact
+        </a>
+
+        <a href="login.html" class="login-link">
+            Login
+        </a>
+
+    </nav>
+
+</header>
+
+
+
+<!-- =====================================================
+     PAGE HERO
+===================================================== -->
+
+<section class="passport-hero">
+
+    <div class="hero-content">
+
+        <span class="hero-small-title">
+            🐾 PET HEALTH RECORD
+        </span>
+
+        <h1>
+            Pet Passport
+        </h1>
+
+        <p>
+            Keep your pet's important health,
+            vaccination and owner information
+            safely organized in one place.
+        </p>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     MAIN PASSPORT AREA
+===================================================== -->
+
+<main class="passport-main">
+
+
+    <div class="passport-container">
+
+
+        <!-- =================================================
+             PASSPORT HEADER
+        ================================================== -->
+
+        <div class="passport-card-header">
+
+            <div class="passport-logo">
+                🐾
+            </div>
+
+            <div>
+
+                <span>
+                    KEERTHANA PET CARE
+                </span>
+
+                <h2>
+                    Pet Passport Registration
+                </h2>
+
+                <p>
+                    Complete the form to create your pet's
+                    health passport.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             FORM
+        ================================================== -->
+
+        <form id="petPassportForm">
+
+
+            <!-- =================================================
+                 PET PHOTO
+            ================================================== -->
+
+            <section class="form-section">
+
+                <div class="section-heading">
+
+                    <div class="section-number">
+                        01
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Pet Photo
+                        </h3>
+
+                        <p>
+                            Upload a clear photo of your pet.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="photo-box">
+
+
+                    <div class="photo-preview"
+                         id="photoPreview">
+
+                        <span id="defaultPhoto">
+                            🐶
+                        </span>
+
+                        <img id="previewImage"
+                             src=""
+                             alt="Pet Photo"
+                             style="display:none;">
+
+                    </div>
+
+
+                    <div class="photo-details">
+
+                        <h4>
+                            Add Pet Photo
+                        </h4>
+
+                        <p>
+                            Choose a clear JPG, JPEG or PNG
+                            image of your pet.
+                        </p>
+
+                        <label for="petPhoto"
+                               class="upload-btn">
+
+                            📷 Upload Photo
+
+                        </label>
+
+                        <input
+                            type="file"
+                            id="petPhoto"
+                            accept="image/png,image/jpeg,image/jpg"
+                            hidden
+                        >
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 PET INFORMATION
+            ================================================== -->
+
+            <section class="form-section">
+
+                <div class="section-heading">
+
+                    <div class="section-number">
+                        02
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Pet Information
+                        </h3>
+
+                        <p>
+                            Enter your pet's basic information.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <div class="form-group">
+
+                        <label for="petName">
+                            Pet Name <span>*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="petName"
+                            placeholder="Enter pet name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="petType">
+                            Pet Type <span>*</span>
+                        </label>
+
+                        <select id="petType"
+                                required>
+
+                            <option value="">
+                                Select pet type
+                            </option>
+
+                            <option value="Dog">
+                                🐶 Dog
+                            </option>
+
+                            <option value="Cat">
+                                🐱 Cat
+                            </option>
+
+                            <option value="Rabbit">
+                                🐰 Rabbit
+                            </option>
+
+                            <option value="Bird">
+                                🐦 Bird
+                            </option>
+
+                            <option value="Other">
+                                🐾 Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="breed">
+                            Breed
+                        </label>
+
+                        <input
+                            type="text"
+                            id="breed"
+                            placeholder="Enter breed"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="gender">
+                            Gender <span>*</span>
+                        </label>
+
+                        <select id="gender"
+                                required>
+
+                            <option value="">
+                                Select gender
+                            </option>
+
+                            <option value="Male">
+                                Male
+                            </option>
+
+                            <option value="Female">
+                                Female
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="dob">
+                            Date of Birth
+                        </label>
+
+                        <input
+                            type="date"
+                            id="dob"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="color">
+                            Colour / Markings
+                        </label>
+
+                        <input
+                            type="text"
+                            id="color"
+                            placeholder="Example: White with brown spots"
+                        >
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 OWNER INFORMATION
+            ================================================== -->
+
+            <section class="form-section">
+
+                <div class="section-heading">
+
+                    <div class="section-number">
+                        03
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Owner Information
+                        </h3>
+
+                        <p>
+                            Enter the pet owner's contact details.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <div class="form-group">
+
+                        <label for="ownerName">
+                            Owner Name <span>*</span>
+                        </label>
+
+                        <input
+                            type="text"
+                            id="ownerName"
+                            placeholder="Enter owner name"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="phone">
+                            Phone Number <span>*</span>
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            placeholder="Enter phone number"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter email address"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="city">
+                            City
+                        </label>
+
+                        <input
+                            type="text"
+                            id="city"
+                            placeholder="Enter city"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group full-width">
+
+                        <label for="address">
+                            Complete Address
+                        </label>
+
+                        <textarea
+                            id="address"
+                            rows="3"
+                            placeholder="Enter complete address"
+                        ></textarea>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 VACCINATION INFORMATION
+            ================================================== -->
+
+            <section class="form-section">
+
+                <div class="section-heading">
+
+                    <div class="section-number">
+                        04
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Vaccination Information
+                        </h3>
+
+                        <p>
+                            Record your pet's vaccination details.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <div class="form-group">
+
+                        <label for="vaccine">
+                            Vaccine Name
+                        </label>
+
+                        <select id="vaccine">
+
+                            <option value="">
+                                Select vaccine
+                            </option>
+
+                            <option value="Rabies">
+                                Rabies
+                            </option>
+
+                            <option value="DHPP">
+                                DHPP
+                            </option>
+
+                            <option value="FVRCP">
+                                FVRCP
+                            </option>
+
+                            <option value="Other">
+                                Other
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="vaccinationDate">
+                            Vaccination Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="vaccinationDate"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="nextDate">
+                            Next Due Date
+                        </label>
+
+                        <input
+                            type="date"
+                            id="nextDate"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="vet">
+                            Veterinarian Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="vet"
+                            placeholder="Veterinarian name"
+                        >
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 HEALTH INFORMATION
+            ================================================== -->
+
+            <section class="form-section">
+
+                <div class="section-heading">
+
+                    <div class="section-number">
+                        05
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Health Information
+                        </h3>
+
+                        <p>
+                            Add important health information.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <div class="form-group">
+
+                        <label for="weight">
+                            Pet Weight
+                        </label>
+
+                        <input
+                            type="text"
+                            id="weight"
+                            placeholder="Example: 8 kg"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="microchip">
+                            Microchip Number
+                        </label>
+
+                        <input
+                            type="text"
+                            id="microchip"
+                            placeholder="Enter microchip number"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group full-width">
+
+                        <label for="health">
+                            Health Conditions / Allergies
+                        </label>
+
+                        <textarea
+                            id="health"
+                            rows="4"
+                            placeholder="Enter allergies, medical conditions or other important information"
+                        ></textarea>
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 EMERGENCY INFORMATION
+            ================================================== -->
+
+            <section class="form-section">
+
+                <div class="section-heading">
+
+                    <div class="section-number">
+                        06
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Emergency Contact
+                        </h3>
+
+                        <p>
+                            Add an emergency contact for your pet.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="form-grid">
+
+
+                    <div class="form-group">
+
+                        <label for="emergencyName">
+                            Contact Name
+                        </label>
+
+                        <input
+                            type="text"
+                            id="emergencyName"
+                            placeholder="Emergency contact name"
+                        >
+
+                    </div>
+
+
+                    <div class="form-group">
+
+                        <label for="emergencyPhone">
+                            Contact Phone
+                        </label>
+
+                        <input
+                            type="tel"
+                            id="emergencyPhone"
+                            placeholder="Emergency phone number"
+                        >
+
+                    </div>
+
+
+                </div>
+
+            </section>
+
+
+
+            <!-- =================================================
+                 CONFIRMATION
+            ================================================== -->
+
+            <div class="confirmation-box">
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        id="agreement"
+                        required
+                    >
+
+                    <span>
+
+                        I confirm that the information provided
+                        in this form is correct to the best of
+                        my knowledge.
+
+                    </span>
+
+                </label>
+
+            </div>
+
+
+
+            <!-- =================================================
+                 FORM BUTTONS
+            ================================================== -->
+
+            <div class="form-buttons">
+
+                <button
+                    type="submit"
+                    class="create-btn"
+                >
+
+                    🐾 Create Pet Passport
+
+                </button>
+
+
+                <button
+                    type="reset"
+                    class="clear-btn"
+                >
+
+                    Clear Form
+
+                </button>
+
+            </div>
+
+
+        </form>
+
+
+
+        <!-- =================================================
+             SUCCESS MESSAGE
+        ================================================== -->
+
+        <div id="successMessage"
+             class="success-message">
+
+            <div class="success-icon">
+                ✓
+            </div>
+
+            <h2>
+                Pet Passport Created Successfully!
+            </h2>
+
+            <p>
+                Your pet's information has been entered
+                successfully.
+            </p>
+
+            <button
+                onclick="window.print()"
+                class="print-btn"
+            >
+
+                🖨️ Print Pet Passport
+
+            </button>
+
+        </div>
+
+
+    </div>
+
+</main>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="footer-content">
+
+
+        <div class="footer-column">
+
+            <h3>
+                🐾 Keerthana Pet Care
+            </h3>
+
+            <p>
+                Compassionate care for healthy,
+                happy and active pets.
+            </p>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>
+                Quick Links
+            </h4>
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="services.html">
+                Services
+            </a>
+
+            <a href="vaccination.html">
+                Vaccination
+            </a>
+
+            <a href="petpassport.html">
+                Pet Passport
+            </a>
+
+        </div>
+
+
+        <div class="footer-column">
+
+            <h4>
+                Contact
+            </h4>
+
+            <p>
+                📞 +91 XXXXX XXXXX
+            </p>
+
+            <p>
+                📧 keerthanapetcare@gmail.com
+            </p>
+
+        </div>
+
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        © 2026 Keerthana Pet Care & Veterinary Clinic
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+    /* ==============================================
+       PET PHOTO PREVIEW
+    ============================================== */
+
+    const petPhoto =
+        document.getElementById("petPhoto");
+
+    const previewImage =
+        document.getElementById("previewImage");
+
+    const defaultPhoto =
+        document.getElementById("defaultPhoto");
+
+
+    petPhoto.addEventListener("change", function () {
+
+        const file = this.files[0];
+
+        if (!file) {
+
+            return;
+
+        }
+
+
+        const reader =
+            new FileReader();
+
+
+        reader.onload = function (event) {
+
+            previewImage.src =
+                event.target.result;
+
+            previewImage.style.display =
+                "block";
+
+            defaultPhoto.style.display =
+                "none";
+
+        };
+
+
+        reader.readAsDataURL(file);
+
+    });
+
+
+
+    /* ==============================================
+       FORM SUBMISSION
+    ============================================== */
+
+    const form =
+        document.getElementById(
+            "petPassportForm"
+        );
+
+
+    const successMessage =
+        document.getElementById(
+            "successMessage"
+        );
+
+
+    form.addEventListener(
+        "submit",
+        function (event) {
+
+            event.preventDefault();
+
+
+            const petName =
+                document.getElementById(
+                    "petName"
+                ).value;
+
+
+            const ownerName =
+                document.getElementById(
+                    "ownerName"
+                ).value;
+
+
+            alert(
+                "Pet Passport Created Successfully! 🐾\n\n" +
+                "Pet Name: " +
+                petName +
+                "\nOwner Name: " +
+                ownerName
+            );
+
+
+            successMessage.style.display =
+                "block";
+
+
+            successMessage.scrollIntoView({
+                behavior: "smooth"
+            });
+
+        }
+    );
+
+
+
+    /* ==============================================
+       RESET FORM
+    ============================================== */
+
+    form.addEventListener(
+        "reset",
+        function () {
+
+            setTimeout(function () {
+
+                previewImage.src = "";
+
+                previewImage.style.display =
+                    "none";
+
+                defaultPhoto.style.display =
+                    "block";
+
+                successMessage.style.display =
+                    "none";
+
+            }, 50);
+
+        }
+    );
+
+</script>
+
+
+
+<!-- =====================================================
+     PAGE-SPECIFIC CSS
+===================================================== -->
+
+<style>
+
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+
+    body {
+
+        font-family: "Poppins", sans-serif;
+
+        color: #30484b;
+
+        background: #f8fcfa;
+
+    }
+
+
+    /* =========================================
+       NAVBAR
+    ========================================= */
+
+    .navbar {
+
+        min-height: 75px;
+
+        padding: 12px 6%;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        gap: 25px;
+
+        background: #ffffff;
+
+        border-bottom: 1px solid #e4efeb;
+
+        position: sticky;
+
+        top: 0;
+
+        z-index: 1000;
+
+    }
+
+
+    .logo {
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 10px;
+
+        color: #164d4b;
+
+        text-decoration: none;
+
+        min-width: 220px;
+
+    }
+
+
+    .logo-icon {
+
+        width: 42px;
+
+        height: 42px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        border-radius: 13px;
+
+        background: #e8f6f1;
+
+        font-size: 22px;
+
+    }
+
+
+    .logo-text {
+
+        display: flex;
+
+        flex-direction: column;
+
+        line-height: 1.2;
+
+    }
+
+
+    .logo-text strong {
+
+        font-size: 18px;
+
+    }
+
+
+    .logo-text small {
+
+        font-size: 10px;
+
+        color: #75898c;
+
+    }
+
+
+    .navbar nav {
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 5px;
+
+        flex-wrap: wrap;
+
+        justify-content: flex-end;
+
+    }
+
+
+    .navbar nav a {
+
+        padding: 9px 11px;
+
+        border-radius: 20px;
+
+        text-decoration: none;
+
+        color: #506569;
+
+        font-size: 12px;
+
+        font-weight: 600;
+
+        transition: 0.25s;
+
+    }
+
+
+    .navbar nav a:hover,
+
+    .navbar nav a.active {
+
+        background: #e7f5ef;
+
+        color: #167765;
+
+    }
+
+
+    .navbar nav .login-link {
+
+        background: #167765;
+
+        color: #ffffff;
+
+        padding-left: 16px;
+
+        padding-right: 16px;
+
+    }
+
+
+    .navbar nav .login-link:hover {
+
+        background: #164d4b;
+
+        color: #ffffff;
+
+    }
+
+
+
+    /* =========================================
+       HERO
+    ========================================= */
+
+    .passport-hero {
+
+        padding: 75px 20px;
+
+        text-align: center;
+
+        background:
+
+            radial-gradient(
+                circle at 15% 20%,
+                rgba(215,241,231,0.9),
+                transparent 32%
+            ),
+
+            radial-gradient(
+                circle at 85% 70%,
+                rgba(220,237,247,0.9),
+                transparent 32%
+            ),
+
+            linear-gradient(
+                135deg,
+                #f8fffc,
+                #f2f9fb
+            );
+
+        border-bottom:
+            1px solid #e4efeb;
+
+    }
+
+
+    .hero-content {
+
+        max-width: 750px;
+
+        margin: auto;
+
+    }
+
+
+    .hero-small-title {
+
+        display: inline-block;
+
+        margin-bottom: 12px;
+
+        padding: 7px 15px;
+
+        border-radius: 20px;
+
+        background: #e6f6ef;
+
+        color: #167765;
+
+        font-size: 11px;
+
+        font-weight: 700;
+
+        letter-spacing: 1px;
+
+    }
+
+
+    .passport-hero h1 {
+
+        margin-bottom: 10px;
+
+        color: #164d4b;
+
+        font-family: Georgia, serif;
+
+        font-size: clamp(38px, 6vw, 58px);
+
+    }
+
+
+    .passport-hero p {
+
+        max-width: 620px;
+
+        margin: auto;
+
+        color: #687c80;
+
+        font-size: 15px;
+
+        line-height: 1.8;
+
+    }
+
+
+
+    /* =========================================
+       MAIN
+    ========================================= */
+
+    .passport-main {
+
+        padding: 70px 20px;
+
+        background:
+
+            radial-gradient(
+                circle at 10% 15%,
+                rgba(229,247,239,0.7),
+                transparent 25%
+            ),
+
+            #f9fcfb;
+
+    }
+
+
+    .passport-container {
+
+        max-width: 1000px;
+
+        margin: auto;
+
+        padding: 42px;
+
+        background: #ffffff;
+
+        border: 1px solid #e2ece8;
+
+        border-radius: 28px;
+
+        box-shadow:
+            0 25px 70px
+            rgba(34,83,75,0.10);
+
+    }
+
+
+
+    /* =========================================
+       PASSPORT CARD HEADER
+    ========================================= */
+
+    .passport-card-header {
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 18px;
+
+        padding-bottom: 30px;
+
+        margin-bottom: 5px;
+
+        border-bottom:
+            1px solid #e7efec;
+
+    }
+
+
+    .passport-logo {
+
+        width: 65px;
+
+        height: 65px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        flex-shrink: 0;
+
+        border-radius: 20px;
+
+        background: #e8f7f0;
+
+        font-size: 32px;
+
+    }
+
+
+    .passport-card-header > div:last-child > span {
+
+        color: #167765;
+
+        font-size: 10px;
+
+        font-weight: 700;
+
+        letter-spacing: 1.5px;
+
+    }
+
+
+    .passport-card-header h2 {
+
+        margin: 4px 0;
+
+        color: #164d4b;
+
+        font-family: Georgia, serif;
+
+        font-size: 29px;
+
+    }
+
+
+    .passport-card-header p {
+
+        color: #788a8d;
+
+        font-size: 13px;
+
+    }
+
+
+
+    /* =========================================
+       FORM SECTION
+    ========================================= */
+
+    .form-section {
+
+        padding: 32px 0;
+
+        border-bottom:
+            1px solid #edf2ef;
+
+    }
+
+
+    .section-heading {
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 14px;
+
+        margin-bottom: 23px;
+
+    }
+
+
+    .section-number {
+
+        width: 42px;
+
+        height: 42px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        border-radius: 13px;
+
+        background: #e8f6f0;
+
+        color: #167765;
+
+        font-size: 12px;
+
+        font-weight: 700;
+
+    }
+
+
+    .section-heading h3 {
+
+        margin-bottom: 2px;
+
+        color: #164d4b;
+
+        font-size: 19px;
+
+    }
+
+
+    .section-heading p {
+
+        color: #849396;
+
+        font-size: 12px;
+
+    }
+
+
+
+    /* =========================================
+       FORM GRID
+    ========================================= */
+
+    .form-grid {
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+        gap: 20px;
+
+    }
+
+
+    .form-group {
+
+        display: flex;
+
+        flex-direction: column;
+
+    }
+
+
+    .form-group.full-width {
+
+        grid-column: 1 / -1;
+
+    }
+
+
+    .form-group label {
+
+        margin-bottom: 7px;
+
+        color: #425a5e;
+
+        font-size: 12px;
+
+        font-weight: 700;
+
+    }
+
+
+    .form-group label span {
+
+        color: #df6666;
+
+    }
+
+
+    .form-group input,
+
+    .form-group select,
+
+    .form-group textarea {
+
+        width: 100%;
+
+        padding: 13px 14px;
+
+        border: 1px solid #dbe8e3;
+
+        border-radius: 11px;
+
+        outline: none;
+
+        background: #fbfdfc;
+
+        color: #334b4f;
+
+        font-family: inherit;
+
+        font-size: 13px;
+
+        transition: 0.25s;
+
+    }
+
+
+    .form-group textarea {
+
+        resize: vertical;
+
+        min-height: 95px;
+
+    }
+
+
+    .form-group input:focus,
+
+    .form-group select:focus,
+
+    .form-group textarea:focus {
+
+        border-color: #239278;
+
+        background: #ffffff;
+
+        box-shadow:
+            0 0 0 3px
+            rgba(35,146,120,0.08);
+
+    }
+
+
+
+    /* =========================================
+       PHOTO
+    ========================================= */
+
+    .photo-box {
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 25px;
+
+        padding: 20px;
+
+        border: 1px dashed #c6ded5;
+
+        border-radius: 18px;
+
+        background: #fbfefc;
+
+    }
+
+
+    .photo-preview {
+
+        width: 140px;
+
+        height: 140px;
+
+        flex-shrink: 0;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        overflow: hidden;
+
+        border-radius: 18px;
+
+        border: 2px dashed #a9cfc1;
+
+        background: #eef8f4;
+
+        color: #5d9d8c;
+
+        font-size: 48px;
+
+    }
+
+
+    .photo-preview img {
+
+        width: 100%;
+
+        height: 100%;
+
+        object-fit: cover;
+
+    }
+
+
+    .photo-details h4 {
+
+        margin-bottom: 5px;
+
+        color: #164d4b;
+
+        font-size: 16px;
+
+    }
+
+
+    .photo-details p {
+
+        max-width: 430px;
+
+        margin-bottom: 15px;
+
+        color: #7b8c90;
+
+        font-size: 12px;
+
+        line-height: 1.6;
+
+    }
+
+
+    .upload-btn {
+
+        display: inline-block;
+
+        padding: 11px 18px;
+
+        border-radius: 25px;
+
+        background: #167765;
+
+        color: #ffffff;
+
+        font-size: 12px;
+
+        font-weight: 700;
+
+        cursor: pointer;
+
+        transition: 0.25s;
+
+    }
+
+
+    .upload-btn:hover {
+
+        background: #164d4b;
+
+        transform: translateY(-2px);
+
+    }
+
+
+
+    /* =========================================
+       CONFIRMATION
+    ========================================= */
+
+    .confirmation-box {
+
+        margin-top: 25px;
+
+        padding: 17px 18px;
+
+        border-radius: 12px;
+
+        background: #f3f9f6;
+
+        border: 1px solid #deebe5;
+
+    }
+
+
+    .confirmation-box label {
+
+        display: flex;
+
+        align-items: flex-start;
+
+        gap: 10px;
+
+        color: #607276;
+
+        font-size: 12px;
+
+        line-height: 1.6;
+
+        cursor: pointer;
+
+    }
+
+
+    .confirmation-box input {
+
+        margin-top: 3px;
+
+        accent-color: #167765;
+
+    }
+
+
+
+    /* =========================================
+       BUTTONS
+    ========================================= */
+
+    .form-buttons {
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 12px;
+
+        margin-top: 25px;
+
+    }
+
+
+    .create-btn,
+
+    .clear-btn,
+
+    .print-btn {
+
+        padding: 14px 24px;
+
+        border: none;
+
+        border-radius: 28px;
+
+        font-family: inherit;
+
+        font-size: 13px;
+
+        font-weight: 700;
+
+        cursor: pointer;
+
+        transition: 0.25s;
+
+    }
+
+
+    .create-btn {
+
+        background: #167765;
+
+        color: #ffffff;
+
+    }
+
+
+    .create-btn:hover {
+
+        background: #164d4b;
+
+        transform: translateY(-2px);
+
+        box-shadow:
+            0 10px 25px
+            rgba(22,119,101,0.18);
+
+    }
+
+
+    .clear-btn {
+
+        background: #eef3f1;
+
+        color: #54676a;
+
+    }
+
+
+    .clear-btn:hover {
+
+        background: #e2ebe7;
+
+    }
+
+
+
+    /* =========================================
+       SUCCESS
+    ========================================= */
+
+    .success-message {
+
+        display: none;
+
+        margin-top: 30px;
+
+        padding: 32px;
+
+        text-align: center;
+
+        border-radius: 18px;
+
+        background: #effaf4;
+
+        border: 1px solid #cfe9dc;
+
+    }
+
+
+    .success-icon {
+
+        width: 58px;
+
+        height: 58px;
+
+        margin: 0 auto 15px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        border-radius: 50%;
+
+        background: #167765;
+
+        color: #ffffff;
+
+        font-size: 26px;
+
+        font-weight: 700;
+
+    }
+
+
+    .success-message h2 {
+
+        margin-bottom: 8px;
+
+        color: #164d4b;
+
+        font-family: Georgia, serif;
+
+        font-size: 24px;
+
+    }
+
+
+    .success-message p {
+
+        margin-bottom: 18px;
+
+        color: #718286;
+
+        font-size: 13px;
+
+    }
+
+
+    .print-btn {
+
+        background: #164d4b;
+
+        color: #ffffff;
+
+    }
+
+
+    .print-btn:hover {
+
+        background: #167765;
+
+    }
+
+
+
+    /* =========================================
+       FOOTER
+    ========================================= */
+
+    .footer {
+
+        padding: 45px 7% 20px;
+
+        background: #123f3d;
+
+        color: #dcebe7;
+
+    }
+
+
+    .footer-content {
+
+        max-width: 1100px;
+
+        margin: auto;
+
+        display: grid;
+
+        grid-template-columns:
+            1.5fr 1fr 1fr;
+
+        gap: 40px;
+
+    }
+
+
+    .footer-column h3 {
+
+        margin-bottom: 12px;
+
+        color: #ffffff;
+
+        font-size: 18px;
+
+    }
+
+
+    .footer-column h4 {
+
+        margin-bottom: 12px;
+
+        color: #ffffff;
+
+        font-size: 14px;
+
+    }
+
+
+    .footer-column p {
+
+        color: #b8cfca;
+
+        font-size: 12px;
+
+        line-height: 1.8;
+
+    }
+
+
+    .footer-column a {
+
+        display: block;
+
+        margin-bottom: 7px;
+
+        color: #b8cfca;
+
+        text-decoration: none;
+
+        font-size: 12px;
+
+    }
+
+
+    .footer-column a:hover {
+
+        color: #ffffff;
+
+    }
+
+
+    .footer-bottom {
+
+        max-width: 1100px;
+
+        margin: 30px auto 0;
+
+        padding-top: 18px;
+
+        border-top: 1px solid rgba(255,255,255,0.12);
+
+        text-align: center;
+
+        color: #9ebbb5;
+
+        font-size: 11px;
+
+    }
+
+
+
+    /* =========================================
+       MOBILE
+    ========================================= */
+
+    @media (max-width: 850px) {
+
+        .navbar {
+
+            flex-direction: column;
+
+            padding: 15px 20px;
+
+        }
+
+
+        .navbar nav {
+
+            justify-content: center;
+
+        }
+
+
+        .passport-container {
+
+            padding: 25px;
+
+        }
+
+
+        .footer-content {
+
+            grid-template-columns: 1fr;
+
+        }
+
+    }
+
+
+    @media (max-width: 600px) {
+
+        .navbar nav a {
+
+            font-size: 11px;
+
+            padding: 7px 8px;
+
+        }
+
+
+        .passport-hero {
+
+            padding: 55px 20px;
+
+        }
+
+
+        .passport-main {
+
+            padding: 35px 12px;
+
+        }
+
+
+        .passport-container {
+
+            padding: 20px 16px;
+
+            border-radius: 20px;
+
+        }
+
+
+        .passport-card-header {
+
+            align-items: flex-start;
+
+        }
+
+
+        .passport-card-header h2 {
+
+            font-size: 23px;
+
+        }
+
+
+        .form-grid {
+
+            grid-template-columns: 1fr;
+
+        }
+
+
+        .form-group.full-width {
+
+            grid-column: auto;
+
+        }
+
+
+        .photo-box {
+
+            flex-direction: column;
+
+            align-items: flex-start;
+
+        }
+
+
+        .form-buttons {
+
+            flex-direction: column;
+
+        }
+
+
+        .create-btn,
+
+        .clear-btn {
+
+            width: 100%;
+
+        }
+
+    }
+
+
+
+    /* =========================================
+       PRINT VERSION
+    ========================================= */
+
+    @media print {
+
+        .navbar,
+
+        .passport-hero,
+
+        .footer,
+
+        .form-buttons,
+
+        .confirmation-box,
+
+        .photo-details {
+
+            display: none !important;
+
+        }
+
+
+        .passport-main {
+
+            padding: 0;
+
+            background: #ffffff;
+
+        }
+
+
+        .passport-container {
+
+            max-width: 100%;
+
+            padding: 20px;
+
+            border: none;
+
+            box-shadow: none;
+
+        }
+
+    }
+
+</style>
+
+
+</body>
+
+</html>

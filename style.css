@@ -1,0 +1,1397 @@
+/* =========================================
+   KEERTHANA PET CARE
+   MAIN STYLESHEET
+========================================= */
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+:root {
+    --green: #16836f;
+    --dark-green: #164d4b;
+    --blue: #226b8f;
+    --cream: #fffaf2;
+    --light-green: #eef8f3;
+    --text: #263d42;
+    --muted: #687b80;
+    --white: #ffffff;
+    --shadow: 0 15px 40px rgba(22, 77, 75, 0.12);
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--text);
+    background: #fffdf9;
+    line-height: 1.6;
+}
+
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+img {
+    max-width: 100%;
+}
+
+
+button,
+input,
+textarea {
+    font-family: inherit;
+}
+
+
+/* =========================================
+   NAVBAR
+========================================= */
+
+.navbar {
+    width: 100%;
+    min-height: 78px;
+    padding: 12px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    background: rgba(255,255,255,0.96);
+    border-bottom: 1px solid #edf0ed;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.04);
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--dark-green);
+}
+
+
+.logo > span {
+    font-size: 31px;
+}
+
+
+.logo strong {
+    display: block;
+    font-size: 21px;
+    color: #176c6a;
+}
+
+
+.logo small {
+    display: block;
+    font-size: 11px;
+    color: #789096;
+}
+
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+
+nav a {
+    padding: 9px 11px;
+    font-size: 13px;
+    font-weight: 600;
+    color: #52666b;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+
+nav a:hover,
+nav a.active {
+    color: var(--green);
+    background: #edf8f4;
+}
+
+
+nav .login-link {
+    background: var(--green);
+    color: white;
+    padding: 10px 17px;
+    border-radius: 22px;
+}
+
+
+nav .login-link:hover {
+    background: var(--dark-green);
+    color: white;
+}
+
+
+/* =========================================
+   COMMON
+========================================= */
+
+.eyebrow {
+    color: var(--green);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 13px 23px;
+    border: none;
+    border-radius: 30px;
+    background: var(--green);
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.btn:hover {
+    transform: translateY(-2px);
+    background: var(--dark-green);
+    box-shadow: 0 10px 25px rgba(22,131,111,0.2);
+}
+
+
+.btn.secondary {
+    background: white;
+    color: var(--green);
+    border: 1px solid #d5e8e2;
+}
+
+
+.section {
+    padding: 80px 7%;
+}
+
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+
+.section-heading h2 {
+    font-size: 38px;
+    color: var(--dark-green);
+    margin: 10px 0;
+}
+
+
+.section-heading p {
+    color: var(--muted);
+}
+
+
+/* =========================================
+   HOME HERO
+========================================= */
+
+.hero {
+    min-height: 650px;
+    padding: 75px 7%;
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 60px;
+    align-items: center;
+    background:
+        radial-gradient(circle at 10% 20%, #eef9f3 0, transparent 32%),
+        radial-gradient(circle at 90% 80%, #edf5fa 0, transparent 30%),
+        #fffdf8;
+}
+
+
+.hero-content h1 {
+    margin: 17px 0;
+    color: var(--dark-green);
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5vw, 66px);
+    line-height: 1.05;
+}
+
+
+.hero-content > p {
+    max-width: 620px;
+    color: var(--muted);
+    font-size: 17px;
+}
+
+
+.hero-buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+
+
+.hero-features {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #58746f;
+}
+
+
+.hero-image {
+    position: relative;
+    max-width: 520px;
+    margin: auto;
+}
+
+
+.hero-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 35px 35px 90px 35px;
+    box-shadow: var(--shadow);
+}
+
+
+.floating-card {
+    position: absolute;
+    left: -25px;
+    bottom: 25px;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+
+.floating-card > span {
+    font-size: 25px;
+}
+
+
+.floating-card strong,
+.floating-card small {
+    display: block;
+}
+
+
+.floating-card small {
+    color: var(--muted);
+}
+
+
+/* =========================================
+   SERVICE CARDS
+========================================= */
+
+.service-grid {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+
+.service-card {
+    overflow: hidden;
+    background: white;
+    border: 1px solid #edf0ed;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+}
+
+
+.service-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+
+.service-card > div {
+    padding: 18px;
+}
+
+
+.card-icon {
+    font-size: 22px;
+}
+
+
+.service-card h3 {
+    margin: 7px 0;
+    color: var(--dark-green);
+}
+
+
+.service-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* =========================================
+   CARE BANNER
+========================================= */
+
+.care-banner {
+    margin: 30px 7% 80px;
+    padding: 45px 55px;
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    overflow: hidden;
+    border-radius: 30px;
+    background: #eaf6f1;
+}
+
+
+.care-banner h2 {
+    margin: 10px 0;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: var(--dark-green);
+}
+
+
+.care-banner p {
+    color: var(--muted);
+}
+
+
+.care-banner img {
+    width: 270px;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 25px;
+}
+
+
+/* =========================================
+   PAGE HEADER
+========================================= */
+
+.page-header {
+    text-align: center;
+    padding: 75px 20px;
+    background:
+        radial-gradient(circle at 20% 30%, #eaf7f2, transparent 35%),
+        radial-gradient(circle at 80% 70%, #eef5fa, transparent 35%),
+        #fffaf3;
+}
+
+
+.page-header h1 {
+    margin: 10px auto;
+    max-width: 800px;
+    font-family: Georgia, serif;
+    color: var(--dark-green);
+    font-size: clamp(35px, 5vw, 52px);
+    line-height: 1.15;
+}
+
+
+.page-header p {
+    color: var(--muted);
+}
+
+
+/* =========================================
+   ABOUT
+========================================= */
+
+.about-section {
+    max-width: 1150px;
+    margin: 70px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+
+.about-photo {
+    width: 100%;
+    max-width: 470px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 24px;
+    box-shadow: var(--shadow);
+}
+
+
+.about-photo img {
+    display: block;
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+
+.about-text h2 {
+    margin: 12px 0;
+    font-family: Georgia, serif;
+    font-size: 40px;
+    line-height: 1.15;
+    color: var(--dark-green);
+}
+
+
+.about-text h2 span,
+.vaccination-info h2 span,
+.cleaning-text h2 span,
+.passport-content h2 span {
+    color: var(--green);
+}
+
+
+.about-text > p {
+    margin: 14px 0;
+    color: var(--muted);
+}
+
+
+.about-points {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+
+.about-points div {
+    padding: 14px;
+    border-radius: 12px;
+    background: #f1f8f5;
+}
+
+
+.about-points b,
+.about-points span {
+    display: block;
+}
+
+
+.about-points span {
+    margin-top: 3px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+
+.info-section {
+    max-width: 1100px;
+    margin: 50px auto 80px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+.info-card {
+    padding: 28px;
+    text-align: center;
+    background: white;
+    border: 1px solid #e8efeb;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.04);
+}
+
+
+.info-card > span {
+    display: block;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+
+.info-card h3 {
+    color: var(--dark-green);
+}
+
+
+.info-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+/* =========================================
+   SERVICES PAGE
+========================================= */
+
+.service-page-grid {
+    max-width: 1100px;
+    margin: 65px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+
+.big-service-card {
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    background: white;
+    border: 1px solid #e9eeeb;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.05);
+}
+
+
+.big-service-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+
+.big-service-card > div {
+    padding: 25px;
+}
+
+
+.big-service-card > div > span {
+    font-size: 25px;
+}
+
+
+.big-service-card h2 {
+    margin: 8px 0;
+    font-size: 21px;
+    color: var(--dark-green);
+}
+
+
+.big-service-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+
+.small-btn {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+
+.simple-cta {
+    margin: 60px 7%;
+    padding: 45px;
+    text-align: center;
+    border-radius: 25px;
+    background: #edf8f3;
+}
+
+
+.simple-cta h2 {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    color: var(--dark-green);
+}
+
+
+.simple-cta p {
+    margin: 8px 0 20px;
+    color: var(--muted);
+}
+
+
+/* =========================================
+   VACCINATION
+========================================= */
+
+.vaccination-doctor {
+    max-width: 1050px;
+    margin: 65px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+
+.vaccination-photo {
+    width: 100%;
+    max-width: 430px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+
+.vaccination-photo img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.vaccination-info h2 {
+    margin: 12px 0;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    line-height: 1.15;
+    color: var(--dark-green);
+}
+
+
+.vaccination-info p {
+    color: var(--muted);
+}
+
+
+.vaccination-points {
+    margin: 22px 0;
+}
+
+
+.vaccination-points div {
+    padding: 7px 0;
+    color: #35665e;
+    font-weight: 600;
+}
+
+
+.vaccine-cards {
+    max-width: 1000px;
+    margin: 30px auto 80px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+/* =========================================
+   CLEANING
+========================================= */
+
+.cleaning-intro {
+    max-width: 1050px;
+    margin: 70px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    gap: 50px;
+    align-items: center;
+}
+
+
+.cleaning-text h2 {
+    margin: 12px 0;
+    font-family: Georgia, serif;
+    font-size: 40px;
+    color: var(--dark-green);
+}
+
+
+.cleaning-text p {
+    margin-bottom: 25px;
+    color: var(--muted);
+}
+
+
+.cleaning-image {
+    max-width: 420px;
+    margin: auto;
+}
+
+
+.cleaning-image img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+
+.gallery-section {
+    padding: 20px 7% 80px;
+}
+
+
+.mini-gallery {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+.mini-gallery > div {
+    overflow: hidden;
+    background: white;
+    border-radius: 18px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+
+.mini-gallery img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+
+.mini-gallery h3 {
+    padding: 15px;
+    color: var(--dark-green);
+}
+
+
+/* =========================================
+   PET PASSPORT
+========================================= */
+
+.passport-section {
+    max-width: 1050px;
+    margin: 70px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+
+.passport-image {
+    max-width: 430px;
+    margin: auto;
+}
+
+
+.passport-image img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+
+.passport-content h2 {
+    margin: 12px 0;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    line-height: 1.15;
+    color: var(--dark-green);
+}
+
+
+.passport-content p {
+    color: var(--muted);
+}
+
+
+.passport-list {
+    margin: 20px 0;
+}
+
+
+.passport-list div {
+    padding: 7px 0;
+    font-weight: 600;
+    color: #35665e;
+}
+
+
+/* =========================================
+   CONTACT
+========================================= */
+
+.contact-section {
+    max-width: 1050px;
+    margin: 65px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+
+.contact-photo {
+    position: relative;
+    max-width: 450px;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+
+.contact-photo img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    display: block;
+}
+
+
+.doctor-label {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    color: white;
+    background: linear-gradient(transparent, rgba(0,0,0,0.8));
+}
+
+
+.doctor-label strong,
+.doctor-label span {
+    display: block;
+}
+
+
+.contact-form-box {
+    padding: 30px;
+    background: white;
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+}
+
+
+.contact-form-box h2 {
+    margin: 8px 0 25px;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    color: var(--dark-green);
+}
+
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+
+.form-group label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 13px;
+    font-weight: 700;
+    color: #3b5559;
+}
+
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #dce7e3;
+    border-radius: 10px;
+    outline: none;
+    background: #fbfdfc;
+    font-size: 14px;
+}
+
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(22,131,111,0.08);
+}
+
+
+.contact-cards {
+    max-width: 1000px;
+    margin: 20px auto 80px;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+
+/* =========================================
+   LOGIN
+========================================= */
+
+.login-page {
+    min-height: 100vh;
+    background: #edf7f3;
+}
+
+
+.login-wrapper {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+
+.login-image {
+    position: relative;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+
+.login-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.login-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+    color: white;
+    background: rgba(12,70,65,0.48);
+}
+
+
+.login-overlay > span {
+    font-size: 55px;
+}
+
+
+.login-overlay h1 {
+    margin: 10px 0;
+    font-family: Georgia, serif;
+    font-size: 48px;
+}
+
+
+.login-overlay p {
+    font-size: 17px;
+}
+
+
+.login-box {
+    align-self: center;
+    width: min(460px, 90%);
+    margin: auto;
+    padding: 35px;
+    background: white;
+    border-radius: 25px;
+    box-shadow: var(--shadow);
+}
+
+
+.back-home {
+    display: inline-block;
+    margin-bottom: 30px;
+    color: var(--green);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+.login-logo {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 18px;
+    border-radius: 50%;
+    background: #eaf7f2;
+    font-size: 27px;
+}
+
+
+.login-box h2 {
+    margin: 8px 0;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: var(--dark-green);
+}
+
+
+.login-box > p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+.login-options {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 10px 0 20px;
+    font-size: 12px;
+}
+
+
+.login-options a {
+    color: var(--green);
+    font-weight: 700;
+}
+
+
+.login-submit {
+    width: 100%;
+}
+
+
+.register-text {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 13px;
+}
+
+
+.register-text a {
+    color: var(--green);
+    font-weight: 700;
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+footer {
+    padding: 45px 7% 25px;
+    text-align: center;
+    background: #143f40;
+    color: white;
+}
+
+
+.footer-brand {
+    font-size: 21px;
+}
+
+
+footer > p {
+    margin: 8px 0;
+    color: #c6d9d6;
+    font-size: 13px;
+}
+
+
+.footer-links {
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 17px;
+}
+
+
+.footer-links a {
+    color: #d7e9e6;
+    font-size: 13px;
+}
+
+
+.footer-links a:hover {
+    color: white;
+}
+
+
+.copyright {
+    padding-top: 15px;
+    border-top: 1px solid rgba(255,255,255,0.12);
+}
+
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+
+@media (max-width: 1100px) {
+
+    .navbar {
+        padding: 12px 3%;
+    }
+
+    nav a {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    .hero {
+        padding: 55px 5%;
+    }
+
+}
+
+
+@media (max-width: 900px) {
+
+    .navbar {
+        position: relative;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        width: 100%;
+        justify-content: center;
+    }
+
+
+    .hero,
+    .about-section,
+    .vaccination-doctor,
+    .cleaning-intro,
+    .passport-section,
+    .contact-section {
+        grid-template-columns: 1fr;
+    }
+
+
+    .hero-content {
+        text-align: center;
+    }
+
+
+    .hero-buttons,
+    .hero-features {
+        justify-content: center;
+    }
+
+
+    .hero-image {
+        width: min(100%, 520px);
+    }
+
+
+    .service-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    .service-page-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .about-photo,
+    .vaccination-photo,
+    .cleaning-image,
+    .passport-image,
+    .contact-photo {
+        max-width: 500px;
+    }
+
+
+    .info-section,
+    .vaccine-cards,
+    .contact-cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+
+    .login-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+
+    .login-image {
+        min-height: 300px;
+        max-height: 350px;
+    }
+
+
+    .login-box {
+        margin: 40px auto;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        padding: 12px 18px;
+    }
+
+
+    nav {
+        gap: 3px;
+    }
+
+
+    nav a {
+        font-size: 11px;
+        padding: 7px;
+    }
+
+
+    .hero {
+        padding: 45px 20px;
+    }
+
+
+    .hero-content h1 {
+        font-size: 40px;
+    }
+
+
+    .hero-image img {
+        height: 330px;
+    }
+
+
+    .floating-card {
+        left: 10px;
+        bottom: 15px;
+    }
+
+
+    .section {
+        padding: 55px 20px;
+    }
+
+
+    .section-heading h2 {
+        font-size: 30px;
+    }
+
+
+    .service-grid,
+    .info-section,
+    .vaccine-cards,
+    .contact-cards,
+    .mini-gallery {
+        grid-template-columns: 1fr;
+    }
+
+
+    .care-banner {
+        margin: 20px;
+        padding: 30px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+
+    .care-banner h2 {
+        font-size: 32px;
+    }
+
+
+    .care-banner img {
+        width: 220px;
+        height: 170px;
+    }
+
+
+    .page-header {
+        padding: 55px 20px;
+    }
+
+
+    .page-header h1 {
+        font-size: 35px;
+    }
+
+
+    .about-section,
+    .vaccination-doctor,
+    .cleaning-intro,
+    .passport-section,
+    .contact-section {
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+
+    .about-text h2,
+    .vaccination-info h2,
+    .cleaning-text h2,
+    .passport-content h2 {
+        font-size: 31px;
+    }
+
+
+    .about-points {
+        grid-template-columns: 1fr;
+    }
+
+
+    .about-photo img,
+    .contact-photo img {
+        height: 280px;
+    }
+
+
+    .vaccination-photo img,
+    .passport-image img,
+    .cleaning-image img {
+        height: 260px;
+    }
+
+
+    .big-service-card {
+        grid-template-columns: 1fr;
+    }
+
+
+    .big-service-card img {
+        height: 220px;
+    }
+
+
+    .login-box {
+        padding: 25px;
+    }
+
+
+    .login-overlay h1 {
+        font-size: 38px;
+    }
+
+}
